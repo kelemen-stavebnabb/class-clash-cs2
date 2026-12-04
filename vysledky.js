@@ -20,10 +20,22 @@ window.TURNAJ = {
     // "V",
   ],
 
-  /* Mapy: "číslo zápasu": "názov mapy". Zobrazí sa na karte zápasu. Príklad: "I": "Mirage" */
+  /* Mapy: "číslo zápasu": "názov mapy". Zobrazí sa na karte zápasu. (vyžrebované) */
   mapy: {
-    // "I": "Mirage",
-    // "II": "Inferno",
+    "I": "Cache",
+    "II": "Vertigo",
+    "III": "Dust2",
+    "IV": "Inferno",
+    "V": "Vertigo",
+    "VI": "Inferno",
+    "VII": "Nuke",
+    "VIII": "Inferno",
+    "IX": "Mirage",
+    "X": "Vertigo",
+    "XI": "Mirage",
+    "XII": "Anubis",
+    "XIII": "Mirage",
+    "XIV": "Dust2",
   },
 
   /* Livestream: vlož odkaz na YouTube video/prenos (napr. "https://www.youtube.com/watch?v=XXXXXXXXXXX")
