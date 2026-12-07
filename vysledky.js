@@ -17,6 +17,9 @@ window.TURNAJ = {
     "IX": [7, 4],
     "X": [1, 7],
     "XI": [7, 1],
+    "XII": [7, 4],
+    "XIII": [10, 3],
+   // "XIV": [7, 1],
   },
 
   /* Skutočný čas začiatku, ak sa líši od plánu. Príklad: "V": "9:35" */
@@ -25,6 +28,7 @@ window.TURNAJ = {
     "IV": "9:25",
     "XI": "12:45",
     "XII": "13:10",
+    "XIV": "14:10",
   },
 
   /* Zápasy, ktoré sa práve hrajú (zobrazia sa červeno). Príklad: ["V"] */
