@@ -14,6 +14,7 @@ window.TURNAJ = {
   /* Skutočný čas začiatku, ak sa líši od plánu. Príklad: "V": "9:35" */
   zaciatok: {
      "III": "8:55",
+    "IV": "9:25",
   },
 
   /* Zápasy, ktoré sa práve hrajú (zobrazia sa červeno). Príklad: ["V"] */
