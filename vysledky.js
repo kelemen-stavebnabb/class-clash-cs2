@@ -24,6 +24,7 @@ window.TURNAJ = {
      "III": "8:55",
     "IV": "9:25",
     "XI": "12:45",
+    "XII": "13:10",
   },
 
   /* Zápasy, ktoré sa práve hrajú (zobrazia sa červeno). Príklad: ["V"] */
