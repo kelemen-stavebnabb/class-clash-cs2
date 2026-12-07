@@ -19,7 +19,7 @@ window.TURNAJ = {
     "XI": [7, 1],
     "XII": [7, 4],
     "XIII": [10, 3],
-   // "XIV": [7, 1],
+    "XIV": [10, 7],
   },
 
   /* Skutočný čas začiatku, ak sa líši od plánu. Príklad: "V": "9:35" */
