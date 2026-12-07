@@ -7,7 +7,7 @@ window.TURNAJ = {
      Víťaz postúpi do ďalšieho zápasu sám. */
   vysledky: {
      "I": [0, 7],
-    // "II": [9, 13],
+     "II": [7, 1],
   },
 
   /* Skutočný čas začiatku, ak sa líši od plánu. Príklad: "V": "9:35" */
